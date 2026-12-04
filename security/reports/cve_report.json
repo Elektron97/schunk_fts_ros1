@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T06:05:35Z",
+  "timestamp": "2026-12-04T14:14:04Z",
   "repository": "SCHUNK-SE-Co-KG/schunk_force_torque_sensor",
   "dependencies_scanned": 71,
   "vulnerabilities_found": 12,
@@ -538,6 +538,7 @@
         "https://github.com/certifi/python-certifi"
       ],
       "aliases": [
+        "CVE-2026-144304",
         "PYSEC-2026-4320"
       ]
     },
@@ -557,6 +558,7 @@
         "https://pypi.org/project/certifi"
       ],
       "aliases": [
+        "CVE-2026-144304",
         "GHSA-6q48-6c7w-9gw2"
       ]
     },

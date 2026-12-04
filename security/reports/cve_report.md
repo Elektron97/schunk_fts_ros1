@@ -1,6 +1,6 @@
 # CVE-Scan Report – schunk_force_torque_sensor
 
-**Scan-Zeitpunkt:** 2026-12-03T06:05:35Z
+**Scan-Zeitpunkt:** 2026-12-04T14:14:04Z
 **Repository:** SCHUNK-SE-Co-KG/schunk_force_torque_sensor
 **Abhängigkeiten geprüft:** 71
 **Schwachstellen gefunden:** 12
@@ -126,7 +126,7 @@
 - **Paket:** PyPI:certifi@2026.6.17
 - **CVSS-Score:** 9.1 (KRITISCH)
 - **Schweregrad:** CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
-- **CVE:** –
+- **CVE:** CVE-2026-144304
 - **Beschreibung:** certifi bundles emSign root CAs with compromised intermediate CA keys
 - **Fix-Version:** 2026.10.18
 - **Referenzen:**
@@ -140,7 +140,7 @@
 - **Paket:** PyPI:certifi@2026.6.17
 - **CVSS-Score:** 9.1 (KRITISCH)
 - **Schweregrad:** CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
-- **CVE:** –
+- **CVE:** CVE-2026-144304
 - **Beschreibung:** certifi bundles emSign root CAs with compromised intermediate CA keys
 - **Fix-Version:** 2026.10.18
 - **Referenzen:**
